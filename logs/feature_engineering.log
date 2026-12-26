@@ -1,0 +1,5 @@
+2026-12-26 22:36:05,717 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-26 22:36:05,718 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-26 22:36:05,756 - feature_engineering - DEBUG - tfidf applied and data transformed
+2026-12-26 22:36:05,802 - feature_engineering - DEBUG - Data saved to ./data/processed/train_tfidf.csv
+2026-12-26 22:36:05,814 - feature_engineering - DEBUG - Data saved to ./data/processed/test_tfidf.csv
