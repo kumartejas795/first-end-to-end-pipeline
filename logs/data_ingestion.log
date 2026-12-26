@@ -1,0 +1,5 @@
+2026-12-26 18:58:11,475 - data_ingestion - ERROR - Unexpected error occurred while loading the data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+2026-12-26 18:58:11,476 - data_ingestion - ERROR - Failed to complete the data ingestion process: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+2026-12-26 19:00:37,765 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/refs/heads/main/spam.csv
+2026-12-26 19:00:37,769 - data_ingestion - DEBUG - Data preprocessing completed
+2026-12-26 19:00:37,799 - data_ingestion - DEBUG - Train and test data saved to ./data/raw
