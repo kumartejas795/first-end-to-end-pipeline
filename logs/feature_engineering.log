@@ -3,3 +3,8 @@
 2026-12-26 22:36:05,756 - feature_engineering - DEBUG - tfidf applied and data transformed
 2026-12-26 22:36:05,802 - feature_engineering - DEBUG - Data saved to ./data/processed/train_tfidf.csv
 2026-12-26 22:36:05,814 - feature_engineering - DEBUG - Data saved to ./data/processed/test_tfidf.csv
+2026-12-30 11:27:23,425 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2026-12-30 11:27:23,426 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2026-12-30 11:27:23,448 - feature_engineering - DEBUG - tfidf applied and data transformed
+2026-12-30 11:27:23,497 - feature_engineering - DEBUG - Data saved to ./data/processed/train_tfidf.csv
+2026-12-30 11:27:23,511 - feature_engineering - DEBUG - Data saved to ./data/processed/test_tfidf.csv
