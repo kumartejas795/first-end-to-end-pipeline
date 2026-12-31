@@ -10,3 +10,25 @@
 2026-12-30 11:29:44,376 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
 2026-12-30 11:29:44,385 - model_evaluation - DEBUG - Model evaluation metrics calculated
 2026-12-30 11:29:44,385 - model_evaluation - DEBUG - Metrics saved to reports/metrics.json
+2026-12-30 13:46:54,974 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2026-12-30 13:46:55,170 - model_evaluation - DEBUG - Model loaded from ./models/model.pkl
+2026-12-30 13:46:55,172 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
+2026-12-30 13:46:55,178 - model_evaluation - DEBUG - Model evaluation metrics calculated
+2026-12-30 13:46:55,178 - model_evaluation - ERROR - Failed to complete the model evaluation process: name 'Live' is not defined
+2026-12-30 13:48:38,458 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2026-12-30 13:48:38,656 - model_evaluation - DEBUG - Model loaded from ./models/model.pkl
+2026-12-30 13:48:38,658 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
+2026-12-30 13:48:38,663 - model_evaluation - DEBUG - Model evaluation metrics calculated
+2026-12-30 13:48:38,664 - model_evaluation - ERROR - Failed to complete the model evaluation process: name 'Live' is not defined
+2026-12-30 13:49:55,741 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2026-12-30 13:49:56,010 - model_evaluation - DEBUG - Model loaded from ./models/model.pkl
+2026-12-30 13:49:56,012 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
+2026-12-30 13:49:56,017 - model_evaluation - DEBUG - Model evaluation metrics calculated
+2026-12-30 13:49:56,178 - model_evaluation - DEBUG - Metrics saved to reports/metrics.json
+2026-12-30 13:49:56,178 - model_evaluation - DEBUG - Metrics saved to reports/metrics.json
+2026-12-30 13:52:49,181 - model_evaluation - DEBUG - Parameters retrieved from params.yaml
+2026-12-30 13:52:49,382 - model_evaluation - DEBUG - Model loaded from ./models/model.pkl
+2026-12-30 13:52:49,384 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
+2026-12-30 13:52:49,393 - model_evaluation - DEBUG - Model evaluation metrics calculated
+2026-12-30 13:52:49,548 - model_evaluation - DEBUG - Metrics saved to reports/metrics.json
+2026-12-30 13:52:49,548 - model_evaluation - DEBUG - Metrics saved to reports/metrics.json
